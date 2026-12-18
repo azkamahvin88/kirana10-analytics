@@ -1,0 +1,4 @@
+data/
+outputs/
+report/*.pdf
+__pycache__/
